@@ -1,0 +1,6 @@
+{
+  "name": "RAIO-X",
+  "description": "Mobile Network Diagnostics & Analysis — Plataforma profissional de diagnóstico, análise de protocolos e auditoria defensiva de redes móveis Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

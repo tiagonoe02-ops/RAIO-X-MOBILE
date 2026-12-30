@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">RAIO-X</string>
+    <string name="app_subtitle">Mobile Network Diagnostics &amp; Analysis</string>
+    <string name="vpn_service_description">Serviço defensivo de encapsulamento VPN local mediante consentimento explícito do utilizador.</string>
+    <string name="notification_channel_monitor_name">Monitorização de Rede</string>
+    <string name="notification_channel_monitor_desc">Alertas sobre alterações de conectividade, DNS ou IP observadas pelo RAIO-X.</string>
+    <string name="notification_channel_vpn_name">Túnel VPN RAIO-X</string>
+    <string name="notification_channel_vpn_desc">Estado real da sessão VPN iniciada pelo utilizador.</string>
+    <string name="cd_radar_visualizer">Radar animado de diagnóstico de rede</string>
+    <string name="cd_back_button">Voltar ao ecrã anterior</string>
+    <string name="cd_settings_button">Abrir definições</string>
+    <string name="cd_refresh_button">Actualizar leitura de rede</string>
+    <string name="cd_clear_history">Apagar histórico</string>
+    <string name="cd_export_report">Exportar relatório</string>
+    <string name="cd_share_report">Partilhar relatório</string>
+    <string name="cd_qr_code">Código QR do perfil WireGuard</string>
+</resources>

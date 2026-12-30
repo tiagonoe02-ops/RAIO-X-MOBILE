@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="raiox_background">#FF05080A</color>
+    <color name="raiox_surface">#FF0B1114</color>
+    <color name="raiox_primary">#FF00FF9C</color>
+    <color name="raiox_cyan">#FF00E5FF</color>
+    <color name="raiox_amber">#FFFFB020</color>
+    <color name="raiox_red">#FFFF3B5C</color>
+    <color name="raiox_text_primary">#FFD6FFE9</color>
+    <color name="raiox_text_secondary">#FF78909C</color>
+</resources>
