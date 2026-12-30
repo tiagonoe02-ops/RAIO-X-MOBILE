@@ -1,0 +1,46 @@
+name: Extrair projeto completo RAIO-X
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Extrair projeto
+        run: |
+          if [ ! -f "raio-x-mobile-network-diagnostics.zip" ]; then
+            echo "ERRO: ZIP não encontrado."
+            exit 1
+          fi
+
+          mkdir -p /tmp/raiox
+
+          unzip -o raio-x-mobile-network-diagnostics.zip \
+            -d /tmp/raiox \
+            -x '.github/workflows/*'
+
+          cp -a /tmp/raiox/. .
+          rm -f raio-x-mobile-network-diagnostics.zip
+
+      - name: Guardar alterações
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração para guardar."
+          else
+            git commit -m "Adicionar projeto completo RAIO-X"
+            git push
+          fi
